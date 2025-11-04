@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "AsyncVideoServer1\\AsyncVideoServer1.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AsyncVideoClient11\\AsyncVideoClient11.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AsyncVideoClient2\\AsyncVideoClient2.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

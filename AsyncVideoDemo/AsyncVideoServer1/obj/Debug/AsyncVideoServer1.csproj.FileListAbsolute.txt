@@ -1,0 +1,7 @@
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoServer1\bin\Debug\AsyncVideoServer1.exe.config
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoServer1\bin\Debug\AsyncVideoServer1.exe
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoServer1\bin\Debug\AsyncVideoServer1.pdb
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoServer1\obj\Debug\AsyncVideoServer1.csproj.AssemblyReference.cache
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoServer1\obj\Debug\AsyncVideoServer1.csproj.CoreCompileInputs.cache
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoServer1\obj\Debug\AsyncVideoServer1.exe
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoServer1\obj\Debug\AsyncVideoServer1.pdb

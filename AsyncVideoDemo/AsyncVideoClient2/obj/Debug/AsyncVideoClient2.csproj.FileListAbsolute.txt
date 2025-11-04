@@ -1,0 +1,10 @@
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoClient2\bin\Debug\AsyncVideoClient2.exe.config
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoClient2\bin\Debug\AsyncVideoClient2.exe
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoClient2\bin\Debug\AsyncVideoClient2.pdb
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoClient2\obj\Debug\AsyncVideoClient2.csproj.AssemblyReference.cache
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoClient2\obj\Debug\AsyncVideoClient2.MainForm1.resources
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoClient2\obj\Debug\AsyncVideoClient2.Properties.Resources.resources
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoClient2\obj\Debug\AsyncVideoClient2.csproj.GenerateResource.cache
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoClient2\obj\Debug\AsyncVideoClient2.csproj.CoreCompileInputs.cache
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoClient2\obj\Debug\AsyncVideoClient2.exe
+D:\Users\Admin\source\repos\AsyncVideoDemo\AsyncVideoClient2\obj\Debug\AsyncVideoClient2.pdb
